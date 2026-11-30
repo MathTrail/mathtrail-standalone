@@ -23,18 +23,18 @@
 		"zod": "4.6.7"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.7",
-		"@types/node": "24.19.2",
-		"@vitest/coverage-v8": "5.1.0",
+		"@biomejs/biome": "2.6.9",
+		"@types/node": "24.19.4",
+		"@vitest/coverage-v8": "5.1.2",
 		"happy-dom": "21.0.4",
-		"marked": "18.2.0",
+		"marked": "18.3.0",
 		"parse5": "8.1.1",
-		"playwright-core": "1.65.0",
-		"preact-render-to-string": "6.8.2",
+		"playwright-core": "1.65.1",
+		"preact-render-to-string": "6.8.3",
 		"typescript": "7.0.2",
-		"vite": "8.3.8",
+		"vite": "8.4.0",
 		"vite-plugin-singlefile": "2.3.4",
-		"vitest": "5.1.0",
+		"vitest": "5.1.2",
 		"yaml": "2.9.1"
 	}
 }
